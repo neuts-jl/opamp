@@ -1,0 +1,23 @@
+-- Project made with formedit: its forms (name.form + name.lua) and modules.
+return {
+  name = "opamp",
+  title = "Op-amp circuits",
+  start = "opamp.form",
+  config = "opamp",
+  icon = "opamp.ico",
+  theme = "Midnight",
+  files = {
+    "opamp.form",
+  },
+  session = {
+    open = {
+      "opamp.form",
+    },
+    active = 1,
+    modified = 1795354411,       -- (the last time a file of it was saved)
+    watches = {
+    },
+    bps = {
+    },
+  },
+}
